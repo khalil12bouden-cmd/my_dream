@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Dream — Réseaux et sécurité</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Comfortaa:wght@600;700&family=Cairo:wght@700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 10.5h9.6L19.5 7H6.5"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></g></symbol>
+</svg>
+
+<div class="page">
+
+    <header class="site-header">
+    <a class="logo" href="index.html" aria-label="My Dream, accueil">
+      <span class="my">my</span>
+      <span class="dream">dream</span>
+    </a>
+
+    <form class="search" role="search">
+      <input type="text" aria-label="Rechercher un produit, une marque" placeholder="Rechercher un produit, une marque...">
+      <button type="submit" aria-label="Rechercher">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+    </form>
+
+    <div class="header-info">
+      <div class="info-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <div class="info-text"><strong>Tunis, Tunisie</strong><small>Livraison partout en Tunisie</small></div>
+      </div>
+
+      <div class="info-item">
+        <div class="phone-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+        </div>
+        <div class="info-text"><strong>28 390 083</strong><small>Service client</small></div>
+      </div>
+
+      <a class="info-item" href="signin.html">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>
+        <span class="info-text"><strong>Mon compte</strong><small>Connexion / Inscription</small></span>
+      </a>
+
+      <a class="cart info-item" href="cart.html" aria-label="Panier">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.5l2.2 10.5h9.6L19.5 7H6.5"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg>
+        <span class="cart-badge">0</span>
+        <span class="cart-label">Panier</span>
+      </a>
+    </div>
+  </header>
+
+    <nav class="main-nav" aria-label="Catégories">
+    <button class="all-cats" type="button">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>
+      Toutes les catégories
+      <svg width="14" height="14" aria-hidden="true"><use href="#i-chevron" style="color:#fff"/></svg>
+    </button>
+    <a id="underline-category" href="laptops.html">Ordinateurs &amp; Gaming</a>
+    <a id="underline-category" href="desktop.html">Ordinateurs de bureau</a>
+    <a id="underline-category" href="consoles.html">Consoles des jeux</a>
+    <a id="underline-category" href="phones.html">Téléphones</a>
+    <a id="underline-category" href="printers.html">Imprimantes</a>
+    <a class="active" href="security.html" aria-current="page">System et securités</a>
+    <a id="underline-category" href="#">Promotions</a>
+  </nav>
+
+    <main class="main">
+
+    <div class="page-head">
+      <div class="section-title">
+        <div class="bar"></div>
+        <div>
+          <h1>Réseaux et sécurité</h1>
+          <p>8 produits</p>
+        </div>
+      </div>
+      <div class="help-pill">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/></svg>
+        <span><b>Besoin d'aide ?</b><small>Nous sommes là !</small></span>
+      </div>
+    </div>
+    <form class="layout">
+
+      <aside class="filters" aria-label="Filtres">
+        <button class="filter-btn" type="reset" title="Réinitialiser les filtres">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg>
+          Filtrer
+        </button>
+
+        <div>
+          <h2>Prix</h2>
+          <div class="slider" aria-hidden="true">
+            <div class="track"></div>
+            <div class="thumb left"></div>
+            <div class="thumb right"></div>
+          </div>
+          <div class="price-range"><span>2199.000 DT</span><span>16129.000 DT</span></div>
+        </div>
+
+        <div>
+          <h2>Catégories</h2>
+          <div class="brand-list">
+          <label class="brand-option">
+            <input type="checkbox" id="brand-cameras" name="brand" value="CAMERAS">
+            <span class="box"><svg width="14" height="14" aria-hidden="true"><use href="#i-check" style="color:#fff"/></svg></span>
+            CAMÉRAS
+          </label>
+          <label class="brand-option">
+            <input type="checkbox" id="brand-acces" name="brand" value="ACCES">
+            <span class="box"><svg width="14" height="14" aria-hidden="true"><use href="#i-check" style="color:#fff"/></svg></span>
+            ALARME &amp; ACCÈS
+          </label>
+          <label class="brand-option">
+            <input type="checkbox" id="brand-coffres" name="brand" value="COFFRES">
+            <span class="box"><svg width="14" height="14" aria-hidden="true"><use href="#i-check" style="color:#fff"/></svg></span>
+            COFFRES-FORTS
+          </label>
+          </div>
+        </div>
+      </aside>
+
+      <section class="products" aria-label="Produits">
+        <article class="product" data-brand="CAMERAS">
+          <div class="product-art">
+            <span class="badge">CAMÉRA</span>
+            <img src="images/security-1.png" alt="Mini caméras de surveillance sans fil">
+          </div>
+          <div class="product-body">
+            <a class="product-title" href="#">Mini caméras de surveillance sans fil</a>
+            <p class="product-desc">Fiche technique à compléter.</p>
+            <div class="product-foot">
+              <span class="price-tag">1599.000 DT</span>
+              <button class="add-btn" type="button">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-cart" style="color:#fff"/></svg>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-brand="CAMERAS">
+          <div class="product-art">
+            <span class="badge">CAMÉRA</span>
+            <img src="images/security-2.png" alt="Caméra Wi-Fi sur douille d'ampoule">
+          </div>
+          <div class="product-body">
+            <a class="product-title" href="#">Caméra Wi-Fi sur douille d'ampoule</a>
+            <p class="product-desc">Fiche technique à compléter.</p>
+            <div class="product-foot">
+              <span class="price-tag">2259.000 DT</span>
+              <button class="add-btn" type="button">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-cart" style="color:#fff"/></svg>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-brand="ACCES">
+          <div class="product-art">
+            <span class="badge">ACCÈS</span>
+            <img src="images/security-3.png" alt="Kit sonnette et lecteur de badge">
+          </div>
+          <div class="product-body">
+            <a class="product-title" href="#">Kit sonnette et lecteur de badge</a>
+            <p class="product-desc">Fiche technique à compléter.</p>
+            <div class="product-foot">
+              <span class="price-tag">2259.000 DT</span>
+              <button class="add-btn" type="button">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-cart" style="color:#fff"/></svg>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-brand="CAMERAS">
+          <div class="product-art">
+            <span class="badge">CAMÉRA</span>
+            <img src="images/security-4.png" alt="Caméra Wi-Fi intérieure blanche">
+          </div>
+          <div class="product-body">
+            <a class="product-title" href="#">Caméra Wi-Fi intérieure blanche</a>
+            <p class="product-desc">Fiche technique à compléter.</p>
+            <div class="product-foot">
+              <span class="price-tag">2259.000 DT</span>
+              <button class="add-btn" type="button">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-cart" style="color:#fff"/></svg>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-brand="CAMERAS">
+          <div class="product-art">
+            <span class="badge">CAMÉRA</span>
+            <img src="images/security-5.png" alt="Caméra dôme de surveillance blanche">
+          </div>
+          <div class="product-body">
+            <a class="product-title" href="#">Caméra dôme de surveillance blanche</a>
+            <p class="product-desc">Fiche technique à compléter.</p>
+            <div class="product-foot">
+              <span class="price-tag">2259.000 DT</span>
+              <button class="add-btn" type="button">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-cart" style="color:#fff"/></svg>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-brand="CAMERAS">
+          <div class="product-art">
+            <span class="badge">CAMÉRA</span>
+            <img src="images/security-6.png" alt="Caméra Wi-Fi rotative Imou">
+          </div>
+          <div class="product-body">
+            <a class="product-title" href="#">Caméra Wi-Fi rotative Imou</a>
+            <p class="product-desc">Fiche technique à compléter.</p>
+            <div class="product-foot">
+              <span class="price-tag">2259.000 DT</span>
+              <button class="add-btn" type="button">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-cart" style="color:#fff"/></svg>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-brand="ACCES">
+          <div class="product-art">
+            <span class="badge">ACCÈS</span>
+            <img src="images/security-7.png" alt="Pointeuse biométrique Dahua à empreinte">
+          </div>
+          <div class="product-body">
+            <a class="product-title" href="#">Pointeuse biométrique Dahua à empreinte</a>
+            <p class="product-desc">Fiche technique à compléter.</p>
+            <div class="product-foot">
+              <span class="price-tag">2259.000 DT</span>
+              <button class="add-btn" type="button">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-cart" style="color:#fff"/></svg>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-brand="COFFRES">
+          <div class="product-art">
+            <span class="badge">COFFRE-FORT</span>
+            <img src="images/security-8.png" alt="Coffre-fort électronique à clés">
+          </div>
+          <div class="product-body">
+            <a class="product-title" href="#">Coffre-fort électronique à clés</a>
+            <p class="product-desc">Fiche technique à compléter.</p>
+            <div class="product-foot">
+              <span class="price-tag">2259.000 DT</span>
+              <button class="add-btn" type="button">
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-cart" style="color:#fff"/></svg>
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+    </form>
+  </main>
+
+    <footer class="site-footer">
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <div class="logo"><span class="my">my</span><span class="dream">dream</span></div>
+        <small>Votre univers High-Tech</small>
+      </div>
+
+      <div class="footer-col">
+        <h3>À propos de nous</h3>
+        <a href="#">Qui sommes-nous</a><a href="#">Nos offres</a><a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h3>Service client</h3>
+        <a href="#">Aide &amp; FAQ</a><a href="#">Livraison</a><a href="#">Retours &amp; Échanges</a>
+      </div>
+      <div class="footer-col">
+        <h3>Informations</h3>
+        <a href="#">Mentions légales</a><a href="#">Politique de confidentialité</a><a href="#">Conditions générales</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Suivez-nous</h3>
+        <div class="socials">
+          <a class="social-link" href="#" aria-label="Facebook">f</a>
+          <a class="social-link" href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="#fff"/></svg></a>
+          <a class="social-link" href="#" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4v10a4 4 0 11-4-4M14 4c.5 2.5 2 4 5 4"/></svg></a>
+          <a class="social-link" href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="#fff"/></svg></a>
+          <a class="social-link" href="#" aria-label="X"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+        </div>
+      </div>
+
+      <div class="payments">
+        <small>Paiement sécurisé</small>
+        <div><span class="pay visa">VISA</span><span class="pay">Mastercard</span><span class="pay">e-DINAR</span></div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <span>© 2025 My Dream. Tous droits réservés.</span>
+      <span>My Dream — Plus qu'un magasin, c'est votre rêve.</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
